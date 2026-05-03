@@ -145,8 +145,8 @@ La clase principal utiliza **horas** como unidad base de almacenamiento interno 
 
 La suite de pruebas incluye 7 categorías:
 
-8. **Validación de entradas y datos** (entradas vacías, caracteres alfanuméricos)
-9. **Funcionalidad de limpieza de pantalla**
+1. **Validación de entradas y datos** (entradas vacías, caracteres alfanuméricos)
+2. **Funcionalidad de limpieza de pantalla**
 
 **Resultado**: ✅ 100% de pruebas pasadas (Lógica + Interfaz)
 
